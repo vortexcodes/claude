@@ -1,0 +1,11 @@
+<strings>
+    <string id="AppName">DJI Osmo Controller</string>
+    <string id="Connecting">Connecting...</string>
+    <string id="Connected">Connected</string>
+    <string id="Disconnected">Disconnected</string>
+    <string id="StartRecording">Start Recording</string>
+    <string id="StopRecording">Stop Recording</string>
+    <string id="Recording">Recording...</string>
+    <string id="SearchingDevices">Searching for DJI Osmo...</string>
+    <string id="Error">Error</string>
+</strings>

@@ -1,0 +1,26 @@
+# Connect IQ Build Files
+bin/
+.store/
+*.prg
+*.iq
+
+# IDE Files
+.project
+.classpath
+.settings/
+.vscode/
+*.code-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Simulator Files
+simulator/
+
+# Temporary Files
+*.tmp
+*.bak
